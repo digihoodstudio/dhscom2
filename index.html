@@ -49,7 +49,7 @@
         "url": "https://digihoodstudio.com/",
         "logo": "https://digihoodstudio.com/digilogo-white.png",
         "image": "https://digihoodstudio.com/digilogo-white.png",
-        "email": "digihoodstudio@gmail.com",
+        "email": "contact@digihoodstudio.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Kathmandu",
@@ -1979,6 +1979,10 @@
         transition: opacity 0.25s ease;
       }
 
+      #formWrap[data-tilt]::after {
+        display: none;
+      }
+
       @media (max-width: 1080px) {
         .head-links .head-link,
         .head-links .head-menu-btn {
@@ -2460,10 +2464,10 @@
       <div class="menu-foot">
         <div class="st" style="--i: 6">
           <p class="eyebrow">Write to us</p>
-          <a class="menu-mail" href="https://mail.google.com/mail/?view=cm&to=digihoodstudio@gmail.com"
+          <a class="menu-mail" href="https://mail.google.com/mail/?view=cm&to=contact@digihoodstudio.com.np"
             target="_blank"
             rel="noopener noreferrer"
-            >digihoodstudio@gmail.com
+            >contact@digihoodstudio.com
             <svg
               class="arrow-ne"
               viewBox="0 0 24 24"
@@ -3008,10 +3012,10 @@
               <div class="cdetail">
                 <dt>Email</dt>
                 <dd>
-                  <a href="https://mail.google.com/mail/?view=cm&to=digihoodstudio@gmail.com"
+                  <a href="https://mail.google.com/mail/?view=cm&to=contact@digihoodstudio.com.np"
             target="_blank"
             rel="noopener noreferrer"
-                    >digihoodstudio@gmail.com
+                    >contact@digihoodstudio.com
                     <svg
                       class="arrow-ne"
                       viewBox="0 0 24 24"
@@ -3032,41 +3036,6 @@
                   <a href="tel:+9779712039972">+977 9712039972</a>
                 </dd>
               </div>
-              <div class="cdetail">
-                <dt>Follow</dt>
-                <dd class="col-follow">
-                  <a
-                    href="https://www.instagram.com/digihoodstudio"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Instagram
-                    <svg
-                      class="arrow-ne"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <path d="M7 17L17 7M17 7H8M17 7v9" />
-                    </svg>
-                  </a>
-                  <a
-                    href="https://www.linkedin.com/company/digihoodstudio"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >LinkedIn
-                    <svg
-                      class="arrow-ne"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                    >
-                      <path d="M7 17L17 7M17 7H8M17 7v9" />
-                    </svg>
-                  </a>
-                </dd>
-              </div>
             </dl>
           </div>
 
@@ -3082,7 +3051,7 @@
               <strong>Something went wrong.</strong>
               <p>
                 Please try again or email us directly at
-                digihoodstudio@gmail.com
+                contact@digihoodstudio.com
               </p>
               <p class="form-detail" id="formErrorDetail"></p>
             </div>
@@ -3280,7 +3249,7 @@
         var emailLinks = d.querySelectorAll(
           'a[href*="mail.google.com/mail/?view=cm"]',
         );
-        var digihoodEmail = "digihoodstudio@gmail.com";
+        var digihoodEmail = "contact@digihoodstudio.com.np";
         var coarse = window.matchMedia("(pointer: coarse)").matches;
         var hoverOff = !window.matchMedia("(hover: hover)").matches;
         var hasTouch = "ontouchstart" in window;
@@ -3343,7 +3312,7 @@
         function handleEmailClick(e) {
           var el =
             e.target && e.target.closest
-              ? e.target.closest('a[href*="digihoodstudio@gmail.com"]')
+              ? e.target.closest('a[href*="contact@digihoodstudio.com.np"]')
               : null;
           if (!el) return;
           e.preventDefault();

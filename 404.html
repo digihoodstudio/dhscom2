@@ -419,7 +419,7 @@
       </div>
       <div class="nf-actions" data-reveal style="--d: 0.36s">
         <a class="pill pill--fill" href="/">Back to home</a>
-        <a class="pill" href="https://mail.google.com/mail/?view=cm&to=digihoodstudio@gmail.com"
+        <a class="pill" href="https://mail.google.com/mail/?view=cm&to=contact@digihoodstudio.com.np"
           target="_blank"
           rel="noopener noreferrer"
           >Report a broken link</a
@@ -446,7 +446,7 @@
         var emailLinks = document.querySelectorAll(
           'a[href*="mail.google.com/mail/?view=cm"]',
         );
-        var digihoodEmail = "digihoodstudio@gmail.com";
+        var digihoodEmail = "contact@digihoodstudio.com.np";
         var coarse = window.matchMedia("(pointer: coarse)").matches;
         var hoverOff = !window.matchMedia("(hover: hover)").matches;
         var hasTouch = "ontouchstart" in window;
@@ -509,7 +509,7 @@
         function handleEmailClick(e) {
           var el =
             e.target && e.target.closest
-              ? e.target.closest('a[href*="digihoodstudio@gmail.com"]')
+              ? e.target.closest('a[href*="contact@digihoodstudio.com.np"]')
               : null;
           if (!el) return;
           e.preventDefault();
